@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Avtoservice", "Avtoservice\Avtoservice.csproj", "{922E0649-AF99-8821-6C31-7AAD530A9B23}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{922E0649-AF99-8821-6C31-7AAD530A9B23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{922E0649-AF99-8821-6C31-7AAD530A9B23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{922E0649-AF99-8821-6C31-7AAD530A9B23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{922E0649-AF99-8821-6C31-7AAD530A9B23}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82D41DC8-69A9-434B-A8F4-40919B166813}
+	EndGlobalSection
+EndGlobal
